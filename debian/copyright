@@ -1,0 +1,9 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: denial-iio-bridge
+Source: https://github.com/mumuxiao722/denial-iio-bridge
+
+Files: *
+Copyright: 2026 mumuxiao722 <zy349931@163.com>
+License: GPL-3.0-or-later
+ On Debian systems, the complete text of the GNU General Public License
+ version 3 can be found in /usr/share/common-licenses/GPL-3.

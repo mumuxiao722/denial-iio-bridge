@@ -1,0 +1,20 @@
+Source: denial-iio-bridge
+Section: misc
+Priority: optional
+Maintainer: mumuxiao722 <zy349931@163.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/mumuxiao722/denial-iio-bridge
+
+Package: denial-iio-bridge
+Architecture: all
+Depends: ${misc:Depends}, python3-gi, iio-sensor-proxy
+Description: org.steinerd shim backed by iio-sensor-proxy for Denial
+ Denial reads orientation, ambient light and proximity from Phonewave's
+ steinerd (org.steinerd.Sensors1).  This service exposes the same D-Bus
+ interface backed by net.hadess.SensorProxy (iio-sensor-proxy), so Denial
+ auto-rotation, automatic brightness and call proximity work on systems
+ that do not package Phonewave.
+ .
+ A stopgap until denialwm/denial#391 is resolved.

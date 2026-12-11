@@ -1,0 +1,3 @@
+denial-iio-bridge usr/libexec
+systemd/denial-iio-bridge.service lib/systemd/system
+dbus/org.steinerd.conf usr/share/dbus-1/system.d
